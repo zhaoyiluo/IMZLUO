@@ -51,7 +51,7 @@ Zhaoyi :)
 
 [05/2021] Attended the graduation commencement. Big Congrats!
 
-<iframe src='//www.cornell.edu/video/commencement-2021-4/embed' width='560' height='315' frameborder='0' allowfullscreen title='CornellCast video'></iframe>
+<iframe src='https://cdnapisec.kaltura.com/p/520801/sp/52080100/embedIframeJs/uiconf_id/56047972/partner_id/520801?iframeembed=true&entry_id=1_tmvu31dm' width='560' height='315' frameborder='0' allowfullscreen title='CornellCast video'></iframe>
 
 ### Experience
 
