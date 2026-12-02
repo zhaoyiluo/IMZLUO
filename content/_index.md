@@ -1,7 +1,8 @@
 ---
-title: "About"
+title: "Home"
 date: 2021-07-10T16:17:30+08:00
 draft: false
+aliases: ["/about/", "/posts/"]
 ---
 
 ### Brief Intro

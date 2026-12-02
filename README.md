@@ -41,15 +41,20 @@ categories: ["C++"]
 
 Put images in `static/images/<post-name>/` and reference them as `/images/<post-name>/<file>.webp`.
 
+> Posts are currently hidden: they stay reachable at their URLs but are not listed on the site, RSS, or sitemap (see `content/posts/_index.md`). To list them again, remove that file, restore the "Writings" menu entry in `config.toml`, and delete `layouts/index.html`.
+
 ## Project Structure
 
 ```
 .
 ├── archetypes/      # Template for `hugo new`
 ├── content/
-│   ├── about/       # About page
-│   └── posts/       # Blog posts, grouped by category
-├── static/images/   # Images used in posts
+│   ├── _index.md    # Home page (intro, news, experience)
+│   └── posts/       # Blog posts, grouped by category (hidden)
+├── layouts/         # Theme overrides (home page)
+├── static/
+│   ├── css/         # Custom CSS
+│   └── images/      # Images used in posts
 ├── themes/cactus/   # Theme (git submodule)
 └── config.toml      # Site configuration
 ```

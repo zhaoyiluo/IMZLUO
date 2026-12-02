@@ -1,6 +1,7 @@
 baseURL = "https://www.imzluo.com"
 languageCode = "en-us"
 title = "IMZLUO"
+disableKinds = ["taxonomy", "term", "RSS"]
 theme = "cactus"
 copyright = "IMZLUO"
 
@@ -8,16 +9,6 @@ copyright = "IMZLUO"
 name = "Home"
 url = "/"
 weight = 1
-
-[[menu.main]]
-name = "Writings"
-url = "/posts"
-weight = 2
-
-[[menu.main]]
-name = "About"
-url = "/about"
-weight = 3
 
 [markup]
   [markup.tableOfContents]
@@ -40,14 +31,8 @@ weight = 3
 
 [params]
   colortheme = "white" # dark, light, white, or classic
-  rss = true
-  showAllPostsArchive = false
-
-  # Home page settings
+  css = ["css/custom.css"]
   description = "I AM ZHAOYI LUO."
-  mainSection = "posts"
-  postsOnHomePage = 5
-  tagsOverview = true
 
   # Post page settings
   show_updated = true
