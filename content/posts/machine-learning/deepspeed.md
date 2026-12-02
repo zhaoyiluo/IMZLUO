@@ -4,15 +4,8 @@ subtitle: "A deep learning optimization library for extreme-scale model training
 date: 2021-07-07T00:42:55+08:00
 lastmod: 2021-07-07T00:42:55+08:00
 draft: false
-authors: ["zhaoyiluo"]
 description: "Introduction to DeepSpeed innovated by Microsoft."
-
-tags: []
 categories: ["Machine Learning"]
-series: []
-
-featuredImage: ""
-featuredImagePreview: ""
 ---
 
 ## Overview

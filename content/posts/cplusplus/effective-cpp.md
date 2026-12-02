@@ -4,15 +4,7 @@ subtitle: "55 Specific Ways to Improve Your Programs and Designs"
 date: 2021-04-19T00:03:54+08:00
 lastmod: 2021-04-19T00:03:54+08:00
 draft: false
-authors: ["zhaoyiluo"]
-description: ""
-
-tags: []
 categories: ["C++"]
-series: []
-
-featuredImage: ""
-featuredImagePreview: ""
 ---
 
 ## CH1: Accustoming Yourself to C++

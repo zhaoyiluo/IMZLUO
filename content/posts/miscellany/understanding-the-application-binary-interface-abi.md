@@ -4,15 +4,7 @@ subtitle: "What is the ABI info when you are using CMake to build your project?"
 date: 2021-07-30T21:18:09+08:00
 lastmod: 2021-07-30T21:18:09+08:00
 draft: false
-authors: ["zhaoyiluo"]
-description: ""
-
-tags: []
 categories: ["Miscellany"]
-series: []
-
-featuredImage: ""
-featuredImagePreview: ""
 ---
 
 ## Foreword

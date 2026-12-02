@@ -4,15 +4,7 @@ subtitle: "42 Specific Ways to Improve Your Use of C++11 and C++14"
 date: 2021-08-22T22:44:11+08:00
 lastmod: 2021-08-22T22:44:11+08:00
 draft: false
-authors: ["zhaoyiluo"]
-description: ""
-
-tags: []
 categories: ["C++"]
-series: []
-
-featuredImage: ""
-featuredImagePreview: ""
 ---
 
 ## CH1: Deducing Types

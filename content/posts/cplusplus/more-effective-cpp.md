@@ -4,15 +4,7 @@ subtitle: "35 New Ways to Improve Your Programs and Designs"
 date: 2021-08-01T00:13:13+08:00
 lastmod: 2021-08-01T00:13:13+08:00
 draft: false
-authors: ["zhaoyiluo"]
-description: ""
-
-tags: []
 categories: ["C++"]
-series: []
-
-featuredImage: ""
-featuredImagePreview: ""
 ---
 
 ## CH1: Basics
