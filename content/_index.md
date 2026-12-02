@@ -13,7 +13,7 @@ I'm Zhaoyi Luo, a native of Shanghai, China.
 
 I earned my Master's degree in Electrical and Computer Engineering from Cornell University in December 2020, where I studied under the guidance of Professor [A. Kevin Tang](https://www.ece.cornell.edu/faculty-directory/kevin-tang).
 
-Currently, I work as a Senior Software Engineer at Microsoft in Shanghai, China, on the High Performance Computing (HPC) team. I focus on enabling customers to run large-scale applications efficiently in the cloud. One of the products our team contributes to is [Azure Batch](https://azure.microsoft.com/en-us/products/batch/).
+Currently, I work as a Senior Software Engineer at Microsoft in Shanghai, China, on Microsoft 365 Substrate. Before that, I spent over four years on the High Performance Computing (HPC) team in Shanghai and Dublin, building [Azure Batch](https://azure.microsoft.com/en-us/products/batch/) to help customers run large-scale applications efficiently in the cloud.
 
 This site is my personal space.
 
@@ -23,7 +23,9 @@ Zhaoyi :)
 
 ### Latest News
 
-[09/2026] Promoted to Senior Software Engineer at Microsoft and moved back to Shanghai, China.
+[12/2026] Moved back to Shanghai, China.
+
+[09/2026] Promoted to Senior Software Engineer at Microsoft.
 
 [01/2025] Relocated to Dublin, Ireland with Microsoft.
 
@@ -53,7 +55,9 @@ Zhaoyi :)
 
 ### Experience
 
-[09/2026-current] Microsoft, Senior Software Engineer, Shanghai, China
+[12/2026-current] Microsoft, Senior Software Engineer, Shanghai, China
+
+[09/2026-11/2026] Microsoft, Senior Software Engineer, Dublin, Ireland
 
 [01/2025-08/2026] Microsoft, Software Engineer II, Dublin, Ireland
 
